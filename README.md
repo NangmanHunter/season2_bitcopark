@@ -1,4 +1,10 @@
 
+## Season 2 준비 (2026.03.21 ~ )
+- **Bitcopark Organization** 생성 및 기존 레포지토리 마이그레이션
+- 시즌 1의 성과를 바탕으로 더 체계적인 스터디를 진행
+
+# Season 1 (2024.11.12 ~ 2026.03.21)
+
 ## 깊이있는 개발자가 되기 위한 스터디
 
 - 깊이있는 개발자가 될때까지 동안 진행되는 **CS & Spring boot 학습 & Spring MVC 프로젝트 리팩토링** 입니다.
@@ -92,6 +98,36 @@
     - OS : 프로세스 관리
     - Network : 컴퓨터와 네트워크 인터넷
 
+- [13주차](/Recap/Week13.md)
+  - OS/Network => 너무 광범위해서 개인 공부로 변경
+  - 차후 스터디 계획 => 데이터구조/알고리즘
+
+- [14주차](/Recap/Week14.md)
+  - 2주간 데이터 구조/알고리즘 끝내기 계획수립
+  - 데이터 구조 전부 직접 구현
+  - PCCP 4월 시험 계획 수립
+  - https://github.com/NangmanHunter/bitcopark-algorithm 에서 진행
+
+- [15주차](/Recap/Week15.md)
+  - 알고리즘 오프라인 스터디 진행
+  - 알고리즘 공부 후 구현, 이론 정리
+
+- [16주차](/Recap/Week16.md)
+  - 그래프 문제 풀어온 후 코드 리뷰
+  - 앞으로 진행할 개인 프로젝트 관련 논의
+
+- [17주차~20주차](/Recap/Week17.md)
+  - 각자 개인 프로젝트 진행
+  - 개인 프로젝트에 대한 발표, 논의 진행
+
+- [21주차](/Recap/Week21.md)
+  - 개인 프로젝트에 대한 발표, 논의 진행
+  - 같이 진행할 프로젝트 논의(법원 동산 경매 API를 이용한 서비스)
+
+- ~21주차 이후(2025.05.01 ~ 2026.03.21)
+  - 각자가 흥미있는 분야를 공부한 후 이를 공유하는 스터디로 변경(1~2주 텀)
+  - 각자 스터디 한 내용으로 발표/논의를 진행
+  - 2026.03.21까지 진행을 bitcopark season 1로 마감하고, github organization 생성 후 기존 프로젝트 마이그레이션 이후 시즌2를 진행 예정
 
 ###  소스 코드 업로드
 1. Main branch에서 새 branch를 생성한다.
@@ -204,17 +240,23 @@ type : subject
         <a href="https://github.com/gunhaa" title="Code">💻</a>
     </td>
     <td align="center">
-      <a href="https://github.com/">
+      <a href="https://github.com/PaiLv99">
         <img src="https://mud-kage.kakaocdn.net/dn/ddUiy9/btsdGABygpb/MsARp4M5vZdcumFmyHKoN1/c360.jpg" width="110px" height="90px" alt=""/>
         <br />
         <sub><b>배지환</b></sub></a><br />
         <a href="https://github.com/" title="Code">💻</a>
     </td>
     <td align="center">
-      <a href="https://github.com/">
+      <a href="https://github.com/asiocvio">
         <img src="https://img1.daumcdn.net/thumb/R1280x0/?fname=http://t1.daumcdn.net/brunch/service/user/cxuc/image/ouT5pWpIm1C2I8RVqlBhspj_qQA.jpg" width="110px;" height="90px" alt=""/><br />
         <sub><b>이재원</b></sub></a><br />
         <a href="https://github.com/" title="Code">💻</a>
+    </td>
+    <td align="center">
+      <a href="https://github.com/">
+        <img src="https://avatars.githubusercontent.com/u/173217464?v=4" width="110px;" height="90px" alt=""/><br />
+        <sub><b>김인수</b></sub></a><br />
+        <a href="https://github.com/NangmanHunter" title="Code">💻</a>
     </td>
   </tr>
 </table>  

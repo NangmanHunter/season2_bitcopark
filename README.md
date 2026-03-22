@@ -1,4 +1,5 @@
 # Season 1 (2024.11.12 ~ 2026.03.21)
+Toc
 - [깊이있는 개발자가 되기 위한 스터디](#깊이있는-개발자가-되기-위한-스터디)
   - [📚 STUDY](#-study)
   - [주차별 활동 정리](#주차별-활동-정리)
@@ -13,6 +14,9 @@
   - [🔹 Folder 컨벤션](#-folder-컨벤션)
   - [🔹 Directory 구조 예제](#-directory-구조-예제)
 - [🔸 참여자](#-참여자)
+
+Etc
+- [Season1_Archive](https://github.com/gunhaa/season1_bitcopark_archive)
 
 
 ## 깊이있는 개발자가 되기 위한 스터디

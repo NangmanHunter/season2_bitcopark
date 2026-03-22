@@ -1,9 +1,4 @@
-
-<details open>
-    <summary>
-
 # Season 2 (2026.04.04 ~ )
-</summary>
 
 - [1회차](#1회차)
 <details>
@@ -34,7 +29,6 @@
 </details>
 
 
-
 ## 1회차
 - [RestAPI 설계](Recap/Season02.Session01.md)
   - RestAPI 설계
@@ -44,16 +38,11 @@
     - Convention 논의
     - GETㆍPOSTㆍPUTㆍDELETE 구별실익 논의
     - PATCH 취급 논의
-</details>
 
 
 
-<details open>
-    <summary>
 
 # Season 1 (2024.11.12 ~ 2026.03.21)
-</summary>
-
 - [깊이있는 개발자가 되기 위한 스터디](#깊이있는-개발자가-되기-위한-스터디)
   - [📚 STUDY](#-study)
   - [주차별 활동 정리](#주차별-활동-정리)
@@ -326,4 +315,3 @@ type : subject
   </tr>
 </table>  
 
-</details>
